@@ -1,0 +1,39 @@
+# Secrets & environment
+*.env
+.env
+secrets.json
+*.secret
+*.key
+*.pfx
+*.pem
+appsettings.*.json
+
+# Credentials / tokens
+*.pat
+credentials.xml
+*.cred
+
+# Data & customer inputs (never commit real CSVs)
+*.csv
+*.xlsx
+!sample-*.csv
+/input/
+/data/
+/Customers/
+
+# Output & logs
+/output/
+*.log
+*_Log.csv
+*_Report_*.csv
+Audit_*/
+
+# Editor / OS
+.vscode/settings.json
+.vs/
+*.suo
+.DS_Store
+Thumbs.db
+
+# PowerShell module cache
+*.psd1.bak

@@ -1,0 +1,3 @@
+UserPrincipalName,DisplayName,NewUPN
+user1@contoso.com,User One,user1@newdomain.com
+user2@contoso.com,User Two,user2@newdomain.com
